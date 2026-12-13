@@ -11,6 +11,14 @@
   },
 
   "notices": [
+    
+    {
+      "id": "2026-12-13-weekly-budget-issue",
+      "title": "週予算の減額に関する不具合のお知らせ",
+      "date": "2026-12-13",
+      "summary": "週予算を減額できない場合の、一時的な回避方法をご案内します。",
+      "url": "https://harapecoful.github.io/week-budget-support/news/2026-12-13-weekly-budget-issue.html"
+    },
     {
       "id": "2026-12-13-weekly-budget-update",
       "title": "週予算をもっと自由に！",
