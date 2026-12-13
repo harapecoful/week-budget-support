@@ -3,8 +3,10 @@
 <html lang="ja">
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>週予算をもっと自由に！ | のこら</title>
+
   <style>
     * {
       box-sizing: border-box;
@@ -12,83 +14,58 @@
 
     body {
       margin: 0;
-      background: #faf9f6;
-      color: #292929;
+      padding: 24px;
+      background: #FAF7F1;
+      color: #222;
       font-family: -apple-system, BlinkMacSystemFont,
-        "Hiragino Kaku Gothic ProN", "Noto Sans JP",
+        "Hiragino Kaku Gothic ProN", "Hiragino Sans",
         sans-serif;
-      line-height: 1.85;
+      line-height: 1.8;
       -webkit-text-size-adjust: 100%;
     }
 
-    main {
+    .card {
+      background: #FFFFFF;
+      border-radius: 20px;
+      padding: 24px;
       max-width: 680px;
       margin: 0 auto;
-      padding: 36px 22px 64px;
     }
 
     .date {
-      color: #888;
-      font-size: 13px;
-      margin: 0 0 12px;
+      font-size: 14px;
+      color: #AAA;
+      margin-bottom: 12px;
     }
 
     h1 {
-      font-size: 26px;
-      line-height: 1.45;
+      font-size: 22px;
+      line-height: 1.4;
       margin: 0 0 20px;
-      letter-spacing: .02em;
     }
 
     h2 {
-      font-size: 20px;
+      font-size: 18px;
       line-height: 1.5;
-      margin: 0 0 16px;
+      margin: 32px 0 12px;
+    }
+
+    h3 {
+      font-size: 16px;
+      margin: 24px 0 10px;
     }
 
     p {
-      font-size: 15px;
-      margin: 0 0 18px;
-    }
-
-    .lead {
       font-size: 16px;
-      margin-bottom: 38px;
-    }
-
-    section {
-      margin: 42px 0;
-    }
-
-    .section-number {
-      color: #64a96b;
-      font-size: 13px;
-      font-weight: 700;
-      letter-spacing: .06em;
-      margin-bottom: 6px;
+      margin: 0 0 20px;
     }
 
     strong {
       font-weight: 700;
     }
 
-    .step {
-      margin: 28px 0 36px;
-    }
-
-    .step-label {
-      display: inline-block;
-      padding: 3px 12px;
-      margin-bottom: 10px;
-      border-radius: 30px;
-      background: #e5f2e5;
-      color: #397a42;
-      font-size: 13px;
-      font-weight: 700;
-    }
-
     figure {
-      margin: 20px auto 28px;
+      margin: 20px 0 28px;
       text-align: center;
     }
 
@@ -98,71 +75,62 @@
       max-width: 340px;
       height: auto;
       margin: 0 auto;
-      border-radius: 15px;
-      border: 1px solid #e9e9e6;
+      border-radius: 12px;
     }
 
     figcaption {
-      max-width: 340px;
-      margin: 10px auto 0;
       font-size: 13px;
-      color: #777;
+      color: #888;
       line-height: 1.6;
+      margin-top: 10px;
     }
 
-    .note {
-      padding: 18px;
-      margin: 22px 0;
-      border-radius: 12px;
-      background: #edf5eb;
-      font-size: 14px;
-      line-height: 1.8;
+    .message {
+      margin-top: 28px;
+      padding: 20px;
+      border-radius: 16px;
+      background: #F2F7F0;
+      font-size: 16px;
     }
 
-    .divider {
-      border: 0;
-      border-top: 1px solid #e7e7e2;
-      margin: 44px 0;
+    .message p {
+      margin: 0 0 12px;
     }
 
-    .closing {
-      margin-top: 40px;
-      color: #666;
-      font-size: 14px;
+    .message p:last-child {
+      margin-bottom: 0;
     }
 
     @media (max-width: 380px) {
-      main {
-        padding: 28px 18px 52px;
+      body {
+        padding: 16px;
       }
 
-      h1 {
-        font-size: 23px;
-      }
-
-      h2 {
-        font-size: 19px;
+      .card {
+        padding: 20px;
       }
     }
   </style>
 </head>
+
 <body>
-<main>
+  <div class="card">
 
-  <p class="date">2026年12月13日</p>
+    <div class="date">2026年12月13日</div>
 
-  <h1>週予算をもっと自由に！</h1>
+    <h1>週予算をもっと自由に！</h1>
 
-  <p class="lead">
-    のこらの週予算が、もっと自分らしく
-    使えるようになりました！<br>
-    今回のアップデートで便利になった機能を
-    ご紹介します。
-  </p>
+    <p>
+      のこらの週予算が、もっと自分らしく
+      使えるようになりました！
+    </p>
 
-  <section>
-    <p class="section-number">01 / カスタマイズ</p>
-    <h2>週予算の名前とアイコンを自由に変更！</h2>
+    <p>
+      今回のアップデートで便利になった機能を
+      ご紹介します。
+    </p>
+
+    <h2>✨ 週予算の名前とアイコンを自由に変更！</h2>
 
     <p>
       週予算ごとに、好きな名前とアイコンを
@@ -175,60 +143,53 @@
       名前に変更できます。
     </p>
 
-    <div class="step">
-      <span class="step-label">STEP 1</span>
-      <p>
-        <strong>
-          週予算設定画面で、編集したい週予算の
-          タイトル部分をタップします。
-        </strong>
-      </p>
+    <h3>① 週予算のタイトルをタップ</h3>
 
-      <figure>
-        <img
-          src="images/weekly-budget-settings.png"
-          alt="週予算設定画面。食費のタイトル部分をタップします。"
-          loading="lazy"
-        >
-        <figcaption>
-          「食費」などの週予算タイトルをタップ
-        </figcaption>
-      </figure>
-    </div>
+    <p>
+      週予算設定画面で、
+      <strong>編集したい週予算のタイトル部分</strong>
+      をタップします。
+    </p>
 
-    <div class="step">
-      <span class="step-label">STEP 2</span>
-      <p>
-        編集画面が開いたら、週予算名や
-        アイコンを変更して保存します。
-      </p>
+    <figure>
+      <img
+        src="images/weekly-budget-settings.png"
+        alt="週予算設定画面。食費のタイトル部分をタップします。"
+        loading="lazy"
+      >
+      <figcaption>
+        「食費」などの週予算タイトルをタップ
+      </figcaption>
+    </figure>
 
-      <figure>
-        <img
-          src="images/weekly-budget-edit.png"
-          alt="週予算の名前とアイコンを編集する画面"
-          loading="lazy"
-        >
-        <figcaption>
-          名前・月予算カテゴリ・アイコンを編集できます
-        </figcaption>
-      </figure>
-    </div>
+    <h3>② 名前やアイコンを変更</h3>
 
-    <div class="note">
+    <p>
+      編集画面が開いたら、週予算名や
+      アイコンを変更して保存します。
+    </p>
+
+    <figure>
+      <img
+        src="images/weekly-budget-edit.png"
+        alt="週予算の名前とアイコンを編集する画面"
+        loading="lazy"
+      >
+      <figcaption>
+        名前・月予算カテゴリ・アイコンを編集できます
+      </figcaption>
+    </figure>
+
+    <div class="message">
       月予算に紐づけて管理するのはもちろん、
       <strong>月予算とは別に、週予算だけを
-      設定することもできます。</strong><br>
+      設定することもできます。</strong>
+      <br>
       暮らしに合った使い方で、自由にやりくりを
       楽しんでください！
     </div>
-  </section>
 
-  <hr class="divider">
-
-  <section>
-    <p class="section-number">02 / 支出履歴</p>
-    <h2>支出履歴がもっとわかりやすく！</h2>
+    <h2>📖 支出履歴がもっとわかりやすく！</h2>
 
     <p>
       週予算に紐づいている支出には、
@@ -264,27 +225,22 @@
       お好みに合わせて、すっきりとした表示にも
       できます。
     </p>
-  </section>
 
-  <hr class="divider">
-
-  <section>
-    <p class="section-number">03 / その他の改善</p>
-    <h2>さらに使いやすく</h2>
+    <h2>🔧 その他の改善</h2>
 
     <p>
       予算の設定や操作性を見直したほか、
       iCloudバックアップと復元の安定性も
       改善しました。
     </p>
-  </section>
 
-  <p class="closing">
-    これからも、無理なく楽しく続けられる
-    家計管理を目指して改善していきます。<br>
-    今後とも「のこら」をよろしくお願いします！
-  </p>
+    <div class="message">
+      これからも、無理なく楽しく続けられる
+      家計管理を目指して改善していきます。
+      <br><br>
+      今後とも「のこら」をよろしくお願いします！
+    </div>
 
-</main>
+  </div>
 </body>
 </html>
