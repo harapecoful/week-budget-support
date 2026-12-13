@@ -1,15 +1,23 @@
+
 {
-  "latestVersion": "1.0.1",
+  "latestVersion": "1.0.5",
   "appStoreURL": "https://apps.apple.com/jp/app/%E9%80%B1%E4%BA%88%E7%AE%97-%E3%81%AE%E3%81%93%E3%82%89/id6805061985",
 
   "updateNotice": {
-    "title": "新しいバージョンがあります",
-    "message": "より使いやすくなった最新版をご利用いただけます。",
+    "title": "週予算がもっと自由に！",
+    "message": "週予算の名前やアイコンを自由に変更できるようになりました。自分に合った週予算で、毎日のやりくりをもっと楽しく！",
     "updateButton": "アップデートする",
     "laterButton": "あとで"
   },
 
   "notices": [
+    {
+      "id": "2026-12-13-weekly-budget-update",
+      "title": "週予算をもっと自由に！",
+      "date": "2026-12-13",
+      "summary": "週予算の名前やアイコンを自由に変更できるようになりました。新しい機能と使い方をご紹介します。",
+      "url": "https://harapecoful.github.io/week-budget-support/news/2026-12-13-weekly-budget-update.html"
+    },
     {
       "id": "2026-09-16-expense-calculator",
       "title": "支出入力がもっと使いやすくなりました",
